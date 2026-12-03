@@ -1,0 +1,15 @@
+# Cài torch trước khi cài các gói bên dưới (máy không có GPU: pip install torch).
+#   GPU NVIDIA: pip install torch --index-url https://download.pytorch.org/whl/cu128
+pyspark>=4.0
+pandas
+pyarrow
+numpy
+matplotlib
+seaborn
+jupyter
+ipykernel
+lightgbm
+neuralforecast
+hierarchicalforecast
+chronos-forecasting>=2.2
+peft

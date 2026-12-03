@@ -1,0 +1,30 @@
+# Dữ liệu (tải từ Kaggle / Spark tạo lại)
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# Mô hình nặng / log huấn luyện
+models/lgb_*.txt
+lightning_logs/
+
+# File tạm
+store_sales_forecast_run1_backup.ipynb
+.ipynb_checkpoints/
+__pycache__/
+*.crc
+spark-warehouse/
+metastore_db/
+derby.log
+
+# Môi trường và thông tin đăng nhập
+.venv/
+venv/
+.env
+kaggle.json
+
+# Hệ điều hành / IDE
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini

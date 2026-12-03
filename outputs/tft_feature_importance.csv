@@ -1,0 +1,32 @@
+group,feature,importance
+Past variable importance over time,observed_target,0.2574566
+Past variable importance over time,dow_cos,0.11174903
+Past variable importance over time,dow_sin,0.10234458
+Past variable importance over time,promo,0.090946876
+Past variable importance over time,dom_sin,0.056328196
+Past variable importance over time,is_holiday,0.055793338
+Past variable importance over time,hol_regional,0.048844367
+Past variable importance over time,trans_log,0.047659405
+Past variable importance over time,oil_z,0.038818087
+Past variable importance over time,hol_national,0.038437836
+Past variable importance over time,is_event,0.03273915
+Past variable importance over time,is_workday,0.02799362
+Past variable importance over time,dom_cos,0.027822915
+Past variable importance over time,is_payday,0.02759638
+Past variable importance over time,hol_local,0.020159377
+Past variable importance over time,is_earthquake,0.015310256
+Future variable importance over time,is_event,0.1918517
+Future variable importance over time,dow_sin,0.12334733
+Future variable importance over time,dom_sin,0.1159164
+Future variable importance over time,dow_cos,0.10081442
+Future variable importance over time,oil_z,0.08575414
+Future variable importance over time,is_holiday,0.08246823
+Future variable importance over time,promo,0.06103672
+Future variable importance over time,hol_regional,0.05976235
+Future variable importance over time,is_workday,0.050038703
+Future variable importance over time,hol_national,0.040815618
+Future variable importance over time,hol_local,0.037132375
+Future variable importance over time,is_payday,0.027823469
+Future variable importance over time,dom_cos,0.01545974
+Future variable importance over time,is_earthquake,0.007778817
+Static covariates,importance,0.025641024
